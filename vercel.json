@@ -1,10 +1,6 @@
 {
   "crons": [
     {
-      "path": "/api/cron/recurring-tasks",
-      "schedule": "0 0 * * 1-5"
-    },
-    {
       "path": "/api/cron/team-eod-digest",
       "schedule": "30 6 * * 1-5"
     }
