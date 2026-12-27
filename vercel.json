@@ -1,8 +1,1 @@
-{
-  "crons": [
-    {
-      "path": "/api/cron/team-eod-digest",
-      "schedule": "30 6 * * 1-5"
-    }
-  ]
-}
+{"crons":[]}
